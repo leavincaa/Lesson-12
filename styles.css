@@ -1,0 +1,68 @@
+@font-face{
+    font-family: "Fake Identity"
+    src: url(fonts/Fake\ Identity.ttf); 
+}
+
+h1{
+    color: green;
+    letter-spacing:20px;
+    word-spacing: 20px;
+    font-family:'Fake Identity';
+}
+
+p{
+    text-indent: 50px;
+    text-align: center;
+    writing-mode: vertical-rl;
+    font-family:'Times New Roman', Times, serif;
+}
+
+h2{
+    text-decoration: overline;
+}
+
+h3{
+    text-decoration: underline;
+}
+
+h4{
+    text-decoration: line-through;
+}
+
+img{
+    clip-path: polygon(25% 0%, 75% 0%, 100% 50%, 75% 100%, 27% 100%, 0% 50%);
+}
+
+#normalText{
+    writing-mode: horizontal-tb;
+    font-style: normal;
+    font-weight: normal;
+}
+
+#italicText{
+    writing-mode: horizontal-tb;
+    font-style: italic;
+    font-weight: bold;
+}
+
+#obliqueText{
+    writing-mode: horizontal-tb;
+    font-style: oblique;
+    font-weight: 900;
+}
+
+a:link{
+    color:red;
+}
+
+a:visited{
+    color: blue;
+}
+
+a:hover{
+    color:green;
+}
+
+a:active{
+    color:yellow;
+}
